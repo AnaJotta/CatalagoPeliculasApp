@@ -101,3 +101,13 @@ Las contribuciones son bienvenidas. Si deseas mejorar la aplicación, por favor 
 
 Este proyecto se distribuye bajo licencia MIT
 
+---
+
+## 📬 Contacto
+Autor: [Ana Jotta](https://github.com/AnaJotta)<br>
+Repositorio principal: [Java](https://github.com/AnaJotta/Java)<br>
+Correo / redes: [![Email](https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail&logoColor=white)](mailto:anajessicamarinmorales@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ana-j-marin-morales/)
+
+
+
